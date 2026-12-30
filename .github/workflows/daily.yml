@@ -1,0 +1,30 @@
+name: daily
+
+on:
+  schedule:
+    - cron: "23 11 * * *"
+  push:
+    branches: [main]
+    paths: [catalog.csv, tools/update.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: daily
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/update.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md UPDATES.md
+          git diff --cached --quiet || git commit -m "Update release digest"
+          git push

@@ -1,0 +1,138 @@
+area,repository,description
+AWS,awslabs/landing-zone-accelerator-on-aws,Multi-account foundation with security controls
+AWS,aws/agent-toolkit-for-aws,Tools and skills for coding agents on AWS
+AWS,aws/aws-cdk,Define infrastructure in code
+AWS,aws/aws-cli,Command line for AWS
+AWS,aws/karpenter-provider-aws,Node scaling for Kubernetes on AWS
+AWS,aws/eks-anywhere,Run EKS on your own infrastructure
+AWS,aws-ia/terraform-aws-eks-blueprints,Terraform patterns for EKS
+AWS,aws-powertools/powertools-lambda-python,Good practices for Lambda functions
+AWS,aws-samples/amazon-bedrock-samples,Examples for Amazon Bedrock
+AWS,awslabs/amazon-bedrock-agentcore-samples,Examples for running agents on AgentCore
+AWS,aws/bedrock-agentcore-sdk-python,Python SDK for AgentCore
+AWS,aws-samples/generative-ai-use-cases,Sample generative AI applications
+AWS,aws-samples/aws-customer-playbook-framework,Security incident response playbooks
+Microsoft and Azure,Azure/Azure-Landing-Zones,Documentation for the Bicep and Terraform landing zones
+Microsoft and Azure,Azure/Enterprise-Scale,Azure landing zone reference implementation
+Microsoft and Azure,Azure/terraform-azurerm-avm-ptn-alz,Verified Terraform module for landing zones
+Microsoft and Azure,Azure/bicep,Language for Azure deployments
+Microsoft and Azure,Azure/bicep-registry-modules,Azure Verified Modules for Bicep
+Microsoft and Azure,Azure/azure-policy,Built-in policy definitions and samples
+Microsoft and Azure,Azure/PSRule.Rules.Azure,Test infrastructure code against Azure good practice
+Microsoft and Azure,Azure/review-checklists,Design review checklists
+Microsoft and Azure,Azure/AKS,Azure Kubernetes Service releases and roadmap
+Microsoft and Azure,Azure/azure-dev,Azure Developer CLI
+Microsoft and Azure,Azure/azure-cli,Command line for Azure
+Microsoft and Azure,Azure/Azure-Sentinel,"Detections, hunting queries and playbooks"
+Microsoft and Azure,microsoft/zerotrustassessment,"Read-only Zero Trust assessment, a community project by Microsoft employees"
+Microsoft and Azure,microsoft/agent-framework,Build agents and multi-agent workflows
+Microsoft and Azure,microsoft/semantic-kernel,SDK for adding AI to applications
+Microsoft and Azure,microsoft/CopilotStudioSamples,Samples for Copilot Studio
+Microsoft and Azure,microsoft/finops-toolkit,Cost reporting and optimization
+Microsoft and Azure,PowerShell/PowerShell,Automation shell and language
+Google Cloud,GoogleCloudPlatform/cloud-foundation-fabric,Terraform modules and landing zone blueprints
+Google Cloud,terraform-google-modules/terraform-example-foundation,Example secure foundation
+Google Cloud,GoogleCloudPlatform/accelerated-platforms,Reference platforms for AI on Google Cloud
+Google Cloud,GoogleCloudPlatform/generative-ai,Notebooks and samples for generative AI
+Google Cloud,google/adk-python,Agent Development Kit
+Google Cloud,google/adk-samples,Sample agents built with the kit
+Google Cloud,googleapis/genai-toolbox,MCP server for databases
+Google Cloud,google-gemini/gemini-cli,Gemini in the terminal
+Google Cloud,google-gemini/cookbook,Examples for the Gemini API
+NVIDIA and GPU,NVIDIA/gpu-operator,Manages GPU software on Kubernetes
+NVIDIA and GPU,NVIDIA/k8s-device-plugin,Makes GPUs available to Kubernetes
+NVIDIA and GPU,NVIDIA/mig-parted,Configure Multi-Instance GPU partitions
+NVIDIA and GPU,NVIDIA/nvidia-container-toolkit,Use GPUs in containers
+NVIDIA and GPU,NVIDIA/dcgm-exporter,GPU metrics for Prometheus
+NVIDIA and GPU,NVIDIA/TensorRT-LLM,Optimized model inference
+NVIDIA and GPU,ai-dynamo/dynamo,Inference serving across many GPUs
+NVIDIA and GPU,ai-dynamo/aiperf,Benchmark AI inference
+NVIDIA and GPU,triton-inference-server/server,Model inference server
+NVIDIA and GPU,vllm-project/vllm,Community inference engine
+NVIDIA and GPU,NVIDIA/GenerativeAIExamples,Reference generative AI workflows
+NVIDIA and GPU,NVIDIA-AI-Blueprints/rag,Reference design for retrieval-augmented generation
+NVIDIA and GPU,NVIDIA/NeMo-Agent-Toolkit,"Connect, profile and evaluate agents"
+NVIDIA and GPU,NVIDIA-NeMo/Guardrails,Programmable guardrails for language models
+NVIDIA and GPU,NVIDIA/garak,Vulnerability scanner for language models
+NVIDIA and GPU,NVIDIA/cuda-samples,Samples for CUDA developers
+NPU and on-device AI,microsoft/onnxruntime,"Run models on CPU, GPU and NPU"
+NPU and on-device AI,microsoft/foundry-local,Run language models on your own device
+NPU and on-device AI,microsoft/windowsappsdk,Windows App SDK for desktop applications
+VMware,vmware/vcf-security-and-compliance-guidelines,Hardening and compliance guidance
+VMware,vmware/terraform-provider-vsphere,Manage vSphere with Terraform
+VMware,vmware/terraform-provider-vcf,Manage VMware Cloud Foundation with Terraform
+VMware,vmware/govmomi,Go library and the govc command line tool
+VMware,ansible-collections/vmware.vmware,Ansible content for VMware
+VMware,ansible-collections/community.vmware,Community Ansible modules for VMware
+VMware,kubernetes-sigs/vsphere-csi-driver,Kubernetes storage on vSphere
+"Nutanix, Citrix, Cisco, Dell and more",nutanix/terraform-provider-nutanix,Manage Nutanix with Terraform
+"Nutanix, Citrix, Cisco, Dell and more",nutanix/nutanix.ansible,Automate Nutanix with Ansible
+"Nutanix, Citrix, Cisco, Dell and more",nutanix-cloud-native/cluster-api-provider-nutanix,Kubernetes clusters on Nutanix
+"Nutanix, Citrix, Cisco, Dell and more",citrix/terraform-provider-citrix,Manage Citrix with Terraform
+"Nutanix, Citrix, Cisco, Dell and more",netscaler/ansible-collection-netscaleradc,Configure NetScaler ADC with Ansible
+"Nutanix, Citrix, Cisco, Dell and more",netscaler/netscaler-k8s-ingress-controller,NetScaler for Kubernetes traffic
+"Nutanix, Citrix, Cisco, Dell and more",CiscoDevNet/terraform-provider-intersight,"Manage Cisco Intersight, including UCS"
+"Nutanix, Citrix, Cisco, Dell and more",CiscoDevNet/ansible-intersight,Ansible modules for Cisco Intersight
+"Nutanix, Citrix, Cisco, Dell and more",CiscoDevNet/terraform-provider-aci,Manage Cisco ACI with Terraform
+"Nutanix, Citrix, Cisco, Dell and more",dell/dellemc-openmanage-ansible-modules,Manage Dell servers with Ansible
+"Nutanix, Citrix, Cisco, Dell and more",dell/iDRAC-Redfish-Scripting,Scripts for Dell server management
+"Nutanix, Citrix, Cisco, Dell and more",HewlettPackard/oneview-python,Python SDK for HPE OneView
+"Nutanix, Citrix, Cisco, Dell and more",NetApp/trident,Kubernetes storage for NetApp
+"Nutanix, Citrix, Cisco, Dell and more",oracle/terraform-provider-oci,Manage Oracle Cloud with Terraform
+"Nutanix, Citrix, Cisco, Dell and more",oci-landing-zones/terraform-oci-core-landingzone,Landing zone for Oracle Cloud
+Claude and Copilot,anthropics/skills,Skills from Anthropic
+Claude and Copilot,anthropics/claude-code,Claude in the terminal
+Claude and Copilot,anthropics/claude-cookbooks,Worked examples for building with Claude
+Claude and Copilot,anthropics/claude-code-action,Claude in GitHub Actions
+Claude and Copilot,github/copilot-cli,GitHub Copilot in the terminal
+Claude and Copilot,github/copilot-sdk,Build with GitHub Copilot
+Claude and Copilot,github/awesome-copilot,"Community skills, agents and instructions for Copilot"
+Claude and Copilot,github/spec-kit,Spec-driven development with coding agents
+Claude and Copilot,agentskills/agentskills,The open Agent Skills specification
+Claude and Copilot,microsoft/skills,Skills for Azure SDK and Microsoft Foundry
+Claude and Copilot,google/skills,"Skills for Google products, including Google Cloud"
+Claude and Copilot,NVIDIA/skills,Skills for NVIDIA software
+MCP,modelcontextprotocol/modelcontextprotocol,The specification
+MCP,modelcontextprotocol/python-sdk,Build servers and clients in Python
+MCP,modelcontextprotocol/typescript-sdk,Build servers and clients in TypeScript
+MCP,modelcontextprotocol/csharp-sdk,Build servers and clients in C#
+MCP,modelcontextprotocol/inspector,Test and debug servers
+MCP,modelcontextprotocol/registry,Registry of published servers
+MCP,modelcontextprotocol/servers,"Reference servers, meant for learning rather than production"
+MCP,microsoft/mcp,Microsoft servers
+MCP,google/mcp,Google servers
+MCP,github/github-mcp-server,GitHub server
+MCP,hashicorp/terraform-mcp-server,Terraform registry and workspaces
+MCP,oracle/mcp,Oracle servers
+MCP,docker/mcp-gateway,Run servers in containers behind a gateway
+Security,prowler-cloud/prowler,Cloud security assessment
+Security,bridgecrewio/checkov,Scan infrastructure code
+Security,aquasecurity/trivy,"Scan containers, code and Kubernetes"
+Security,cisagov/ScubaGear,CISA assessment for Microsoft 365
+Security,cisagov/ScubaGoggles,CISA assessment for Google Workspace
+Security,SigmaHQ/sigma,Detection rules that convert to many SIEM formats
+Security,falcosecurity/falco,Runtime threat detection
+Security,microsoft/PyRIT,Risk testing for generative AI
+Security,OWASP/www-project-top-10-for-large-language-model-applications,Common risks in AI applications
+Security,OWASP/CheatSheetSeries,Short security guides
+Security,OWASP/ASVS,Application security requirements
+Security,ossf/scorecard,Check the security practices of open source projects
+Security,sigstore/cosign,Sign and verify software
+Security,anchore/syft,List what is inside software
+Security,ComplianceAsCode/content,Security baselines for operating systems
+Security,wazuh/wazuh,Security monitoring platform
+Automation and operations,hashicorp/terraform,Infrastructure as code
+Automation and operations,opentofu/opentofu,Open source infrastructure as code
+Automation and operations,ansible/ansible,Configuration and orchestration
+Automation and operations,open-policy-agent/opa,Policy as code
+Automation and operations,kyverno/kyverno,Policy for Kubernetes
+Automation and operations,hashicorp/vault,Secrets management
+Automation and operations,hashicorp/packer,Build machine images
+Automation and operations,kubernetes/kubernetes,Container orchestration
+Automation and operations,argoproj/argo-cd,GitOps delivery for Kubernetes
+Automation and operations,vmware-tanzu/velero,Kubernetes backup and migration
+Automation and operations,prometheus/prometheus,Metrics and alerting
+Automation and operations,grafana/grafana,Dashboards
+Automation and operations,open-telemetry/opentelemetry-collector,"Collect traces, metrics and logs"
+Automation and operations,infracost/infracost,Cost estimates for infrastructure code
+Automation and operations,opencost/opencost,Kubernetes cost monitoring
