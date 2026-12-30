@@ -26,6 +26,8 @@ More than 100 projects worth knowing for enterprise cloud, infrastructure, secur
 
 ![Map of agent tools, MCP, cloud foundations, infrastructure and security projects](docs/architecture.svg)
 
+Open and edit in draw.io: [architecture](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fcloud-ai-reference-library%2Fmain%2Fdocs%2Farchitecture.drawio) · [workflow](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fcloud-ai-reference-library%2Fmain%2Fdocs%2Fworkflow.drawio)
+
 ## Vendor architecture guides
 
 | Vendor | Guide |
@@ -229,14 +231,7 @@ More than 100 projects worth knowing for enterprise cloud, infrastructure, secur
 
 ## How it stays current
 
-```mermaid
-flowchart LR
-    C[catalog.csv] --> J[Daily GitHub Actions job]
-    G[GitHub release data] --> J
-    J --> U[UPDATES.md<br/>releases this week]
-    J --> R[README.md<br/>the list]
-    J --> N[Needs attention<br/>archived, moved or missing]
-```
+![How the list stays current, as a flowchart](docs/workflow.svg)
 
 The job records facts only: project, version and date. It does not summarize release notes or recommend upgrades. A second job checks that every GitHub link works, weekly and on each change.
 
@@ -260,7 +255,7 @@ cloud-ai-reference-library/
 │   ├── daily.yml            publishes new releases every day
 │   └── links.yml            checks every link
 ├── catalog.csv              the source of the list
-├── docs/architecture.svg
+├── docs/               diagrams, as images and editable draw.io files
 ├── tools/
 │   ├── check_links.py
 │   └── update.py
@@ -272,4 +267,4 @@ cloud-ai-reference-library/
 
 The text and scripts here are [MIT licensed](LICENSE). This repository links to other projects and does not copy their code. Each has its own license.
 
-This is an independent list, not affiliated with or endorsed by any vendor named here. Product names are trademarks of their owners.
+This is an independent list, not affiliated with or endorsed by any vendor named here. Diagrams were made with draw.io. Product names and icons belong to their owners.
