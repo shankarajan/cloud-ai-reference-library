@@ -3,7 +3,7 @@
 Stable releases from the last 7 days, for the 137 projects in this library.
 This page is rebuilt every day from GitHub's release data.
 
-**Last checked:** 2026-12-31 18:54 UTC
+**Last checked:** 2027-01-01 18:56 UTC
 
 ## AWS
 
@@ -13,19 +13,12 @@ This page is rebuilt every day from GitHub's release data.
 | 2026-12-30 | [aws/aws-cdk](https://github.com/aws/aws-cdk) | [`v2.280.1`](https://github.com/aws/aws-cdk/releases) |
 | 2026-12-28 | [aws/karpenter-provider-aws](https://github.com/aws/karpenter-provider-aws) | [`v1.9.6`](https://github.com/aws/karpenter-provider-aws/releases) |
 | 2026-12-28 | [aws/aws-cdk](https://github.com/aws/aws-cdk) | [`v2.280.0`](https://github.com/aws/aws-cdk/releases) |
-| 2026-12-24 | [aws/karpenter-provider-aws](https://github.com/aws/karpenter-provider-aws) | [`v1.16.0`](https://github.com/aws/karpenter-provider-aws/releases) |
 
 ## Google Cloud
 
 | Date | Project | Release |
 |---|---|---|
 | 2026-12-30 | [GoogleCloudPlatform/cloud-foundation-fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) | [`v62.0.0`](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/releases) |
-
-## NVIDIA and GPU
-
-| Date | Project | Release |
-|---|---|---|
-| 2026-12-25 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [`v0.36.0`](https://github.com/vllm-project/vllm/releases) |
 
 ## Nutanix, Citrix, Cisco, Dell and more
 
@@ -37,9 +30,9 @@ This page is rebuilt every day from GitHub's release data.
 
 | Date | Project | Release |
 |---|---|---|
-| 2026-12-30 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | [`v1.8.63`](https://github.com/modelcontextprotocol/registry/releases) |
-| 2026-12-30 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | [`v1.8.62`](https://github.com/modelcontextprotocol/registry/releases) |
-| 2026-12-30 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | [`v1.8.61`](https://github.com/modelcontextprotocol/registry/releases) |
+| 2027-01-01 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | [`v1.8.69`](https://github.com/modelcontextprotocol/registry/releases) |
+| 2027-01-01 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | [`v1.8.68`](https://github.com/modelcontextprotocol/registry/releases) |
+| 2027-01-01 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | [`v1.8.67`](https://github.com/modelcontextprotocol/registry/releases) |
 | 2026-12-29 | [microsoft/mcp](https://github.com/microsoft/mcp) | [`Fabric.Mcp.Server-1.10.0`](https://github.com/microsoft/mcp/releases) |
 | 2026-12-26 | [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | [`2.21.0`](https://github.com/modelcontextprotocol/inspector/releases) |
 | 2026-12-26 | [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | [`1.0.10`](https://github.com/modelcontextprotocol/inspector/releases) |
