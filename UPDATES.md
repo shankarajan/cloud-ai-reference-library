@@ -3,7 +3,7 @@
 Stable releases from the last 7 days, for the 137 projects in this library.
 This page is rebuilt every day from GitHub's release data.
 
-**Last checked:** 2027-01-01 18:56 UTC
+**Last checked:** 2027-01-02 17:28 UTC
 
 ## AWS
 
@@ -30,13 +30,13 @@ This page is rebuilt every day from GitHub's release data.
 
 | Date | Project | Release |
 |---|---|---|
+| 2027-01-02 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | [`v1.8.70`](https://github.com/modelcontextprotocol/registry/releases) |
+| 2027-01-02 | [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | [`2.22.0`](https://github.com/modelcontextprotocol/inspector/releases) |
+| 2027-01-01 | [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | [`1.0.11`](https://github.com/modelcontextprotocol/inspector/releases) |
+| 2027-01-01 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | [`v2.11.0`](https://github.com/modelcontextprotocol/servers/releases) |
 | 2027-01-01 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | [`v1.8.69`](https://github.com/modelcontextprotocol/registry/releases) |
 | 2027-01-01 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | [`v1.8.68`](https://github.com/modelcontextprotocol/registry/releases) |
-| 2027-01-01 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | [`v1.8.67`](https://github.com/modelcontextprotocol/registry/releases) |
 | 2026-12-29 | [microsoft/mcp](https://github.com/microsoft/mcp) | [`Fabric.Mcp.Server-1.10.0`](https://github.com/microsoft/mcp/releases) |
-| 2026-12-26 | [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | [`2.21.0`](https://github.com/modelcontextprotocol/inspector/releases) |
-| 2026-12-26 | [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) | [`1.0.10`](https://github.com/modelcontextprotocol/inspector/releases) |
-| 2026-12-25 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | [`v2.10.0`](https://github.com/modelcontextprotocol/servers/releases) |
 
 ## Security
 
